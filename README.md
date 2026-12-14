@@ -60,4 +60,4 @@ A `CITATION.cff` file is included for GitHub citation metadata. The archival DOI
 
 ## License
 
-No reuse license has been imposed in this pre-release package. A software/data license should be selected explicitly before public publication; absence of a license otherwise leaves reuse rights reserved by default.
+This repository uses a mixed-license model. Software code under `code/` is licensed under the MIT License. Author-generated figures, derived result tables, design and metadata files, protocols, provenance records, and documentation are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise noted. Third-party source datasets are not redistributed and are not covered by these licenses. See `LICENSE` for details.

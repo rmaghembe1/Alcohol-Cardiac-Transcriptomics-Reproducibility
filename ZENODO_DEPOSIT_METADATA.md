@@ -18,6 +18,6 @@
 
 For a GitHub-connected Zenodo workflow, enable the repository in Zenodo and create the GitHub release `v1.0.0`. Zenodo will archive the release and mint the record DOI. The resulting DOI should then be added to the manuscript Data and Code Availability statement and to the repository README/CITATION metadata.
 
-## License decision
+## Licenses
 
-Select the intended reuse license explicitly before publication. This package intentionally does not make that legal choice on the author's behalf.
+This is a mixed-license research compendium. Software code under `code/` is licensed under the MIT License. Author-generated figures, derived result tables, design and metadata files, protocols, provenance records, and documentation are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise noted. Third-party source datasets are not redistributed and are excluded from these licenses.
