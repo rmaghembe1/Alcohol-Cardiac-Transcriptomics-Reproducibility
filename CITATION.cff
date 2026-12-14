@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research compendium, please cite the archived Zenodo release and the associated manuscript."
+title: "Alcohol Cardiac Transcriptomics Reproducibility"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Maghembe
+    given-names: Reuben S.
+    orcid: "https://orcid.org/0000-0003-2453-5993"
+repository-code: "https://github.com/rmaghembe1/Alcohol-Cardiac-Transcriptomics-Reproducibility"
+abstract: >-
+  Reproducibility compendium containing analysis code, derived statistical tables,
+  figures, sample-design metadata and software provenance for secondary analyses of
+  ethanol-associated transcriptional responses across human cardiac cultures and
+  mouse myocardium, with separately contextualized peripheral immune evidence.
+keywords:
+  - ethanol
+  - myocardial transcriptomics
+  - RNA-seq
+  - edgeR
+  - DESeq2
+  - reproducibility

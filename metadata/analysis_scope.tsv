@@ -1,0 +1,9 @@
+component	status	boundary
+human GSE218604	included	3 control vs 3 ethanol cardiac cultures; edgeR QL; 22-gene prespecified panel
+mouse C1	included	untreated stratum, 4 ethanol vs 3 saline mice
+mouse C2	included	antibiotic-pretreated stratum, 4 ethanol vs 3 saline mice
+mouse S1	included	same-chip sensitivity, 4 ethanol vs 2 saline mice; shares animals with C1
+antibiotic main effect	not estimated	pretreatment is confounded with sequencing chip
+ethanol-by-antibiotic interaction	not estimated	pretreatment is confounded with sequencing chip
+pathway enrichment	not estimated	out of frozen analysis scope
+private author correspondence	not distributed	used only as internal provenance; not part of public release

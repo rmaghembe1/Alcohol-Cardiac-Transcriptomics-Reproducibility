@@ -1,0 +1,6 @@
+source	accession	role	redistribution_policy
+NCBI GEO	GSE218604	human cardiac spheroid RNA-seq source	reference accession; source matrix not redistributed
+NCBI GEO	GSE125917	human cardiomyocyte comparator	reference accession; source files not redistributed
+NCBI GEO	GSE195981	human stem-cell cardiac comparator	reference accession; source files not redistributed
+NCBI GEO	GSE294937	mouse myocardium RNA-seq source	reference accession; source workbook/count matrix not redistributed
+NCBI BioProject	PRJNA523863	rhesus PBMC immune-context source	reference accession; source files not redistributed

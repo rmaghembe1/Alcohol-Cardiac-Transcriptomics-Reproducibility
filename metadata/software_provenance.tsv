@@ -1,0 +1,9 @@
+analysis	software	version	note
+human cardiac GSE218604	R	4.5.3	historical frozen run
+human cardiac GSE218604	edgeR	4.8.2	robust quasi-likelihood, legacy=FALSE
+human cardiac GSE218604	limma	3.66.0	historical frozen run
+human cardiac GSE218604	statmod	1.5.2	historical frozen run
+mouse myocardium GSE294937	R	4.4.3	locked runtime
+mouse myocardium GSE294937	DESeq2	1.46.0	Wald tests; parametric fit; ratio size factors
+mouse myocardium GSE294937	ggplot2	4.0.3	runtime dependency
+mouse myocardium GSE294937	GenomeInfoDbData	1.2.13	runtime dependency

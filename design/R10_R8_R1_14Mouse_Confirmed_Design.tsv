@@ -1,0 +1,15 @@
+sample_id	group	antibiotic	ethanol	chip	primary_include	same_chip_C1_include	primary_stratum
+ConSal1	ConSal	0	0	S5X-312	1	1	C1
+ConSal2	ConSal	0	0	S5X-334	1	0	C1
+ConSal4	ConSal	0	0	S5X-312	1	1	C1
+ConEtOH1	ConEtOH	0	1	S5X-312	1	1	C1
+ConEtOH2	ConEtOH	0	1	S5X-312	1	1	C1
+ConEtOH3	ConEtOH	0	1	S5X-312	1	1	C1
+ConEtOH4	ConEtOH	0	1	S5X-312	1	1	C1
+AntiSal1	AntiSal	1	0	S5X-313	1	0	C2
+AntiSal3	AntiSal	1	0	S5X-313	1	0	C2
+AntiSal4	AntiSal	1	0	S5X-313	1	0	C2
+AntiEtOH1	AntiEtOH	1	1	S5X-313	1	0	C2
+AntiEtOH2	AntiEtOH	1	1	S5X-313	1	0	C2
+AntiEtOH3	AntiEtOH	1	1	S5X-313	1	0	C2
+AntiEtOH4	AntiEtOH	1	1	S5X-313	1	0	C2

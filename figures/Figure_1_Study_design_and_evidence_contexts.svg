@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="522pt" height="432pt" viewBox="0 0 522 432" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 432 
+L 522 432 
+L 522 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.4222 118.1736 
+L 254.4228 118.1736 
+Q 260.5302 118.1736 260.5302 115.6464 
+L 260.5302 77.3496 
+Q 260.5302 74.8224 254.4228 74.8224 
+L 44.4222 74.8224 
+Q 38.3148 74.8224 38.3148 77.3496 
+L 38.3148 115.6464 
+Q 38.3148 118.1736 44.4222 118.1736 
+z
+" clip-path="url(#p3e3c308230)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.4222 167.7456 
+L 254.4228 167.7456 
+Q 260.5302 167.7456 260.5302 165.2184 
+L 260.5302 126.9216 
+Q 260.5302 124.3944 254.4228 124.3944 
+L 44.4222 124.3944 
+Q 38.3148 124.3944 38.3148 126.9216 
+L 38.3148 165.2184 
+Q 38.3148 167.7456 44.4222 167.7456 
+z
+" clip-path="url(#p3e3c308230)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 274.6242 118.1736 
+L 484.6248 118.1736 
+Q 490.7322 118.1736 490.7322 115.6464 
+L 490.7322 77.3496 
+Q 490.7322 74.8224 484.6248 74.8224 
+L 274.6242 74.8224 
+Q 268.5168 74.8224 268.5168 77.3496 
+L 268.5168 115.6464 
+Q 268.5168 118.1736 274.6242 118.1736 
+z
+" clip-path="url(#p3e3c308230)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 274.6242 167.7456 
+L 484.6248 167.7456 
+Q 490.7322 167.7456 490.7322 165.2184 
+L 490.7322 126.9216 
+Q 490.7322 124.3944 484.6248 124.3944 
+L 274.6242 124.3944 
+Q 268.5168 124.3944 268.5168 126.9216 
+L 268.5168 165.2184 
+Q 268.5168 167.7456 274.6242 167.7456 
+z
+" clip-path="url(#p3e3c308230)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m19c8d21fcd" d="M 0 3.464102 
+C 0.91869 3.464102 1.799877 3.099102 2.44949 2.44949 
+C 3.099102 1.799877 3.464102 0.91869 3.464102 0 
+C 3.464102 -0.91869 3.099102 -1.799877 2.44949 -2.44949 
+C 1.799877 -3.099102 0.91869 -3.464102 0 -3.464102 
+C -0.91869 -3.464102 -1.799877 -3.099102 -2.44949 -2.44949 
+C -3.099102 -1.799877 -3.464102 -0.91869 -3.464102 0 
+C -3.464102 0.91869 -3.099102 1.799877 -2.44949 2.44949 
+C -1.799877 3.099102 -0.91869 3.464102 0 3.464102 
+z
+" style="stroke: #346995"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m19c8d21fcd" x="56.637" y="201.5712" style="fill: #346995; stroke: #346995"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m89376e9ec4" d="M 0 3.464102 
+C 0.91869 3.464102 1.799877 3.099102 2.44949 2.44949 
+C 3.099102 1.799877 3.464102 0.91869 3.464102 0 
+C 3.464102 -0.91869 3.099102 -1.799877 2.44949 -2.44949 
+C 1.799877 -3.099102 0.91869 -3.464102 0 -3.464102 
+C -0.91869 -3.464102 -1.799877 -3.099102 -2.44949 -2.44949 
+C -3.099102 -1.799877 -3.464102 -0.91869 -3.464102 0 
+C -3.464102 0.91869 -3.099102 1.799877 -2.44949 2.44949 
+C -1.799877 3.099102 -0.91869 3.464102 0 3.464102 
+z
+" style="stroke: #187a78"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m89376e9ec4" x="174.087" y="201.5712" style="fill: #187a78; stroke: #187a78"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="mf7153212f6" d="M 0 3.464102 
+C 0.91869 3.464102 1.799877 3.099102 2.44949 2.44949 
+C 3.099102 1.799877 3.464102 0.91869 3.464102 0 
+C 3.464102 -0.91869 3.099102 -1.799877 2.44949 -2.44949 
+C 1.799877 -3.099102 0.91869 -3.464102 0 -3.464102 
+C -0.91869 -3.464102 -1.799877 -3.099102 -2.44949 -2.44949 
+C -3.099102 -1.799877 -3.464102 -0.91869 -3.464102 0 
+C -3.464102 0.91869 -3.099102 1.799877 -2.44949 2.44949 
+C -1.799877 3.099102 -0.91869 3.464102 0 3.464102 
+z
+" style="stroke: #bd7a27"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#mf7153212f6" x="291.537" y="201.5712" style="fill: #bd7a27; stroke: #bd7a27"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="26.1" y="9.93" transform="rotate(-0 26.1 9.93)">A</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="54.288" y="32.302875" transform="rotate(-0 54.288 32.302875)">Published mouse cohort  |  GSE294937</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="54.288" y="41.58" transform="rotate(-0 54.288 41.58)">14 independent male mice; 5 g/kg ethanol or saline; myocardium at 3 h</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="51.939" y="63.936" transform="rotate(-0 51.939 63.936)">C1  Untreated</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="53.8182" y="90.459906" transform="rotate(-0 53.8182 90.459906)">Saline  (n = 3)</text>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="me1353030c6" d="M 0 4.123106 
+C 1.09346 4.123106 2.142283 3.688669 2.915476 2.915476 
+C 3.688669 2.142283 4.123106 1.09346 4.123106 0 
+C 4.123106 -1.09346 3.688669 -2.142283 2.915476 -2.915476 
+C 2.142283 -3.688669 1.09346 -4.123106 0 -4.123106 
+C -1.09346 -4.123106 -2.142283 -3.688669 -2.915476 -2.915476 
+C -3.688669 -2.142283 -4.123106 -1.09346 -4.123106 0 
+C -4.123106 1.09346 -3.688669 2.142283 -2.915476 2.915476 
+C -2.142283 3.688669 -1.09346 4.123106 0 4.123106 
+z
+" style="stroke: #ffffff; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="68.382" y="103.5936" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="68.382" y="112.9445" transform="rotate(-0 68.382 112.9445)">1</text>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m2a12b94188" d="M 0 4.123106 
+C 1.09346 4.123106 2.142283 3.688669 2.915476 2.915476 
+C 3.688669 2.142283 4.123106 1.09346 4.123106 0 
+C 4.123106 -1.09346 3.688669 -2.142283 2.915476 -2.915476 
+C 2.142283 -3.688669 1.09346 -4.123106 0 -4.123106 
+C -1.09346 -4.123106 -2.142283 -3.688669 -2.915476 -2.915476 
+C -3.688669 -2.142283 -4.123106 -1.09346 -4.123106 0 
+C -4.123106 1.09346 -3.688669 2.142283 -2.915476 2.915476 
+C -2.142283 3.688669 -1.09346 4.123106 0 4.123106 
+z
+" style="stroke: #ffffff; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m2a12b94188" x="113.013" y="103.5936" style="fill: #bd7a27; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="113.013" y="112.9445" transform="rotate(-0 113.013 112.9445)">2</text>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="157.644" y="103.5936" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="157.644" y="112.9445" transform="rotate(-0 157.644 112.9445)">4</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="53.8182" y="140.031906" transform="rotate(-0 53.8182 140.031906)">Ethanol  (n = 4)</text>
+   </g>
+   <g id="PathCollection_7">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="68.382" y="153.1656" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="68.382" y="162.5165" transform="rotate(-0 68.382 162.5165)">1</text>
+   </g>
+   <g id="PathCollection_8">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="113.013" y="153.1656" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="113.013" y="162.5165" transform="rotate(-0 113.013 162.5165)">2</text>
+   </g>
+   <g id="PathCollection_9">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="157.644" y="153.1656" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="157.644" y="162.5165" transform="rotate(-0 157.644 162.5165)">3</text>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#me1353030c6" x="202.275" y="153.1656" style="fill: #346995; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="202.275" y="162.5165" transform="rotate(-0 202.275 162.5165)">4</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="282.141" y="63.936" transform="rotate(-0 282.141 63.936)">C2  Antibiotics (14 days)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="284.0202" y="90.459906" transform="rotate(-0 284.0202 90.459906)">Saline  (n = 3)</text>
+   </g>
+   <g id="PathCollection_11">
+    <defs>
+     <path id="m225a28f31c" d="M 0 4.123106 
+C 1.09346 4.123106 2.142283 3.688669 2.915476 2.915476 
+C 3.688669 2.142283 4.123106 1.09346 4.123106 0 
+C 4.123106 -1.09346 3.688669 -2.142283 2.915476 -2.915476 
+C 2.142283 -3.688669 1.09346 -4.123106 0 -4.123106 
+C -1.09346 -4.123106 -2.142283 -3.688669 -2.915476 -2.915476 
+C -3.688669 -2.142283 -4.123106 -1.09346 -4.123106 0 
+C -4.123106 1.09346 -3.688669 2.142283 -2.915476 2.915476 
+C -2.142283 3.688669 -1.09346 4.123106 0 4.123106 
+z
+" style="stroke: #ffffff; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="298.584" y="103.5936" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="298.584" y="112.9445" transform="rotate(-0 298.584 112.9445)">1</text>
+   </g>
+   <g id="PathCollection_12">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="343.215" y="103.5936" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="343.215" y="112.9445" transform="rotate(-0 343.215 112.9445)">3</text>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="387.846" y="103.5936" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="387.846" y="112.9445" transform="rotate(-0 387.846 112.9445)">4</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="284.0202" y="140.031906" transform="rotate(-0 284.0202 140.031906)">Ethanol  (n = 4)</text>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="298.584" y="153.1656" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="298.584" y="162.5165" transform="rotate(-0 298.584 162.5165)">1</text>
+   </g>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="343.215" y="153.1656" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="343.215" y="162.5165" transform="rotate(-0 343.215 162.5165)">2</text>
+   </g>
+   <g id="PathCollection_16">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="387.846" y="153.1656" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="387.846" y="162.5165" transform="rotate(-0 387.846 162.5165)">3</text>
+   </g>
+   <g id="PathCollection_17">
+    <g clip-path="url(#p3e3c308230)">
+     <use xlink:href="#m225a28f31c" x="432.477" y="153.1656" style="fill: #187a78; stroke: #ffffff; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="432.477" y="162.5165" transform="rotate(-0 432.477 162.5165)">4</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="42.543" y="181.548" transform="rotate(-0 42.543 181.548)">S1: S5X-312 only (4 ethanol / 2 saline); omit ConSal2 only.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="67.4424" y="203.63995" transform="rotate(-0 67.4424 203.63995)">S5X-312</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="184.8924" y="203.63995" transform="rotate(-0 184.8924 203.63995)">S5X-313</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="302.3424" y="203.63995" transform="rotate(-0 302.3424 203.63995)">S5X-334</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 32.6772 344.3688 
+L 176.9058 344.3688 
+Q 183.0132 344.3688 183.0132 342.4032 
+L 183.0132 272.5488 
+Q 183.0132 270.5832 176.9058 270.5832 
+L 32.6772 270.5832 
+Q 26.5698 270.5832 26.5698 272.5488 
+L 26.5698 342.4032 
+Q 26.5698 344.3688 32.6772 344.3688 
+z
+" clip-path="url(#pa38a1e88db)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 187.7112 344.3688 
+L 331.9398 344.3688 
+Q 338.0472 344.3688 338.0472 342.4032 
+L 338.0472 272.5488 
+Q 338.0472 270.5832 331.9398 270.5832 
+L 187.7112 270.5832 
+Q 181.6038 270.5832 181.6038 272.5488 
+L 181.6038 342.4032 
+Q 181.6038 344.3688 187.7112 344.3688 
+z
+" clip-path="url(#pa38a1e88db)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 342.7452 344.3688 
+L 486.9738 344.3688 
+Q 493.0812 344.3688 493.0812 342.4032 
+L 493.0812 272.5488 
+Q 493.0812 270.5832 486.9738 270.5832 
+L 342.7452 270.5832 
+Q 336.6378 270.5832 336.6378 272.5488 
+L 336.6378 342.4032 
+Q 336.6378 344.3688 342.7452 344.3688 
+z
+" clip-path="url(#pa38a1e88db)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 32.6772 394.2648 
+L 486.9738 394.2648 
+Q 493.0812 394.2648 493.0812 392.2992 
+L 493.0812 358.7328 
+Q 493.0812 356.7672 486.9738 356.7672 
+L 32.6772 356.7672 
+Q 26.5698 356.7672 26.5698 358.7328 
+L 26.5698 392.2992 
+Q 26.5698 394.2648 32.6772 394.2648 
+z
+" clip-path="url(#pa38a1e88db)" style="fill: #f7f9fa; stroke: #d9e0e5; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="26.1" y="238.458" transform="rotate(-0 26.1 238.458)">B</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Liberation Sans'; text-anchor: start; fill: #222222" x="54.288" y="258.022875" transform="rotate(-0 54.288 258.022875)">Separate evidence contexts</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="104.7915" y="283.1328" transform="rotate(-0 104.7915 283.1328)">GSE218604</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(62.273531 301.018523)">Human cardiac spheroids</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(74.053219 309.640477)">~17 mM · 5 weeks</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(78.951656 318.26243)">3 cultures / arm</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(59.357906 326.884383)">Historical edgeR reanalysis</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="259.8255" y="283.1328" transform="rotate(-0 259.8255 283.1328)">GSE125917</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(211.060852 301.018523)">Human iPSC cardiomyocytes</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(233.985656 309.640477)">50 mM · 5 days</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(233.987414 318.26243)">3 libraries / arm</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(225.852258 326.884383)">Deposited estimates</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #222222" x="414.8595" y="283.1328" transform="rotate(-0 414.8595 283.1328)">GSE195981</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(365.055398 301.018523)">Human stem-cell cardiac cells</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(390.684305 309.640477)">100 mM · 24 h</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(371.407547 318.26243)">2 libraries / arm + losartan</text>
+    <text style="font-size: 7.5px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(381.514383 326.884383)">Descriptive ordering</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(120.934125 372.920768)">Rhesus PBMCs: resting drinking-group and within-group LPS comparisons</text>
+    <text style="font-size: 8.4px; font-family: 'Liberation Sans'; fill: #222222" transform="translate(146.139375 382.455607)">Published immune evidence; not paired with cardiac samples</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e3c308230">
+   <rect x="26.1" y="17.28" width="469.8" height="194.4"/>
+  </clipPath>
+  <clipPath id="pa38a1e88db">
+   <rect x="26.1" y="246.24" width="469.8" height="151.2"/>
+  </clipPath>
+ </defs>
+</svg>
