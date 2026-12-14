@@ -16,7 +16,7 @@
 
 ## DOI workflow
 
-For a GitHub-connected Zenodo workflow, enable the repository in Zenodo and create the GitHub release `v1.0.0`. Zenodo will archive the release and mint the record DOI. The resulting DOI should then be added to the manuscript Data and Code Availability statement and to the repository README/CITATION metadata.
+GitHub release `v1.0.0` has been archived by Zenodo and published as DOI: 10.5281/zenodo.25205738 (https://zenodo.org/records/25205738).
 
 ## Licenses
 

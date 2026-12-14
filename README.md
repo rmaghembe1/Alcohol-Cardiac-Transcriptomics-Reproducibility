@@ -56,7 +56,7 @@ No funding was received for this study. The author declares no competing interes
 
 ## Citation and DOI
 
-A `CITATION.cff` file is included for GitHub citation metadata. The archival DOI will be minted through Zenodo from the versioned GitHub release. Once assigned, the DOI should be added to the manuscript and repository landing page.
+A `CITATION.cff` file is included for GitHub citation metadata. Version v1.0.0 is archived in Zenodo at DOI: 10.5281/zenodo.25205738 (https://zenodo.org/records/25205738).
 
 ## License
 
